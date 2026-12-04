@@ -1,6 +1,7 @@
 import { Link, NavLink, Outlet , useNavigate} from "react-router";
 import { useAuth } from "../context/auth-context";
 import { supabase } from "../lib/supabase";
+import DataSources from "./DataSources";
 import "./Layout.css";
 
 const NAV_LINKS = [
@@ -52,7 +53,7 @@ function Layout() {
       </main>
       <footer className="site-footer">
         <p>PathFinder · Career exploration made clearer</p>
-        <p>Privacy · Data sources · Help</p>
+        <DataSources />
       </footer>
     </div>
   );

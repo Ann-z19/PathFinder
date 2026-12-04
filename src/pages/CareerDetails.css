@@ -185,7 +185,8 @@
 /* Phones: tighter gaps so all 5 tabs fit without scrolling */
 @media (max-width: 480px) {
   .career-tabs {
-    gap: var(--space-3);
+    justify-content: space-between;
+    gap: var(--space-1);
   }
 }
 

@@ -3,6 +3,7 @@ import occupationsData from '../data/occupations.json'
 import { rankOccupations } from '../lib/matching'
 import CareerCard from '../components/CareerCard'
 import { useAssessment } from "../context/assessment-context"
+import { useCompare } from "../context/compare-context"
 import questionsData from "../data/questions.json"
 import { calculateScores, getTopAreas } from "../lib/scoring"
 import { Link, useLocation, useNavigate } from "react-router"
@@ -18,6 +19,7 @@ function Results() {
   const location = useLocation()
   const navigate = useNavigate()
   const { answers } = useAssessment()
+  const { compareList } = useCompare()
   // true only when we arrive straight from the last assessment question
   const [isRevealing, setIsRevealing] = useState(location.state?.justFinished === true)
   const [selectedZone, setSelectedZone] = useState(null)
@@ -69,11 +71,18 @@ function Results() {
       <div className="results-workspace">
         <aside className="results-sidebar">
           <InterestProfile scores={scores} topAreas={topAreas} />
-          <JobZoneFilter selectedZone={selectedZone} onSelect={setSelectedZone} />
         </aside>
 
         <div className="results-main">
-          <p className="results-count">Top {topMatches.length} matches</p>
+          <JobZoneFilter selectedZone={selectedZone} onSelect={setSelectedZone} />
+          <div className="results-bar">
+            <p className="results-count">Top {topMatches.length} matches</p>
+            {compareList.length > 0 && (
+              <Link to="/compare" className="btn btn-primary results-compare">
+                View comparison ({compareList.length})
+              </Link>
+            )}
+          </div>
 
           <ul className="career-list">
             {topMatches.map((occ) => (

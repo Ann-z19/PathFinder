@@ -22,7 +22,7 @@
   gap: var(--space-6);
 }
 
-/* One card holding the interest profile and the preparation filter (Figma "Profile and filters") */
+/* Card holding the interest profile */
 .results-sidebar {
   display: flex;
   flex-direction: column;
@@ -41,6 +41,26 @@
   flex-direction: column;
   gap: var(--space-3);
   min-width: 0;
+}
+
+/* "Top 10 matches" + "View comparison". Stays at the top while the list scrolls,
+   so the button is in reach after adding a career further down. */
+.results-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 52px; /* same height with or without the button */
+  background: var(--color-bg);
+}
+
+.results-compare {
+  height: 36px;
+  padding: 0 18px;
+  text-decoration: none;
 }
 
 /* "Top 10 matches" */
@@ -80,7 +100,8 @@
     flex-direction: column;
   }
 
-  .results-sidebar {
+  .results-sidebar,
+  .results-main {
     width: 100%;
   }
 }

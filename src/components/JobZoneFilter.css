@@ -1,26 +1,27 @@
-/* "Preparation level" filter, below the profile in the Results sidebar.
-   Matches Figma "Preparation filter" (Day + Night Mode). */
+/* Preparation level filter, above the career matches on the Results page. */
 
 .job-zone-filter {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding-top: 14px;
-  border-top: 1px solid var(--color-panel-divider);
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 
 .filter-label {
   font-family: var(--font-body);
-  font-size: var(--text-xs);
+  font-size: var(--text-md);
   font-weight: var(--weight-bold);
-  text-transform: uppercase;
   color: var(--color-label);
 }
 
+/* As many equal columns as fit: one row on desktop, 2 x 2 on a phone */
 .filter-options {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;

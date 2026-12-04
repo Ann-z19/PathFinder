@@ -1,0 +1,37 @@
+/* "Data sources" in the footer, and the modal it opens. */
+
+.data-sources-open {
+  padding: 0;
+  background: none;
+  border: none;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.data-sources {
+  width: min(560px, calc(100vw - 40px));
+  max-height: calc(100vh - 40px);
+  padding: 0; /* the padding is on the body, so a click inside never counts as outside */
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+}
+
+.data-sources::backdrop {
+  background: rgb(15 18 13 / 0.6);
+}
+
+.data-sources-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+}
+
+.data-sources-body p {
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}

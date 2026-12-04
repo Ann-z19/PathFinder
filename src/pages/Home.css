@@ -17,7 +17,7 @@
 }
 
 .home-eyebrow {
-  font-size: 15px;
+  font-size: var(--text-base);
   font-weight: 500;
   color: var(--color-eyebrow);
 }
@@ -28,7 +28,7 @@
 }
 
 .home-lead {
-  font-size: 15px;
+  font-size: var(--text-base);
   line-height: var(--leading-relaxed);
   color: var(--color-text-muted);
 }
@@ -66,7 +66,7 @@
 .journey-label,
 .journey-evidence-label {
   font-family: var(--font-body);
-  font-size: 10px;
+  font-size: var(--text-xs);
   font-weight: var(--weight-bold);
   text-transform: uppercase;
   color: var(--color-feature-label);
@@ -144,6 +144,48 @@
   color: var(--color-feature-muted);
 }
 
+/* ---------- Below the hero: "How the assessment works" ---------- */
+
+.how {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin-top: 56px;
+}
+
+.how h2 {
+  font-size: 28px;
+}
+
+.how-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.how-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.how-item h3 {
+  font-size: 20px;
+}
+
+.how-item p {
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
 /* ---------- Narrow screens ---------- */
 
 @media (max-width: 900px) {
@@ -164,5 +206,9 @@
 
   .journey {
     padding: var(--space-6);
+  }
+
+  .how-list {
+    grid-template-columns: 1fr;
   }
 }

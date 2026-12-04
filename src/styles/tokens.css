@@ -14,7 +14,7 @@
   --forest-700: #284139;
   --ink-900: #111a19;
   --ink-950: #0f120d;
-  --slate-600: #5a5f5d;
+  --slate-600: #454a48;
   --copper-500: #bb6830;
   --night-surface: #1b2926;
   --night-track: #293937;
@@ -144,10 +144,10 @@
   --font-display: 'DM Serif Display', Georgia, serif;   /* logo, page titles, career names */
   --font-body: 'Inter', system-ui, 'Segoe UI', sans-serif;
 
-  --text-xs: 11px;    /* uppercase labels, footer */
-  --text-sm: 12px;    /* badges, filter options */
-  --text-md: 13px;    /* buttons, meta text, nav links */
-  --text-base: 14px;  /* body text */
+  --text-xs: 14px;    /* uppercase labels, footer */
+  --text-sm: 14px;    /* badges, filter options */
+  --text-md: 15px;    /* buttons, meta text, nav links */
+  --text-base: 16px;  /* body text */
   --text-lg: 24px;    /* career name on cards */
   --text-logo: 25px;
   --text-xl: 40px;    /* page title */
@@ -239,7 +239,7 @@
   --color-compare-row-a: var(--ink-900);
   --color-compare-row-b: var(--night-track);
   --color-compare-divider: var(--night-border);
-  --color-compare-label: #7a9e96;
+  --color-compare-label: var(--night-muted);
   --color-compare-value: var(--night-text);
   --color-compare-match: var(--mint-200);
   --color-compare-remove-bg: transparent;
@@ -284,7 +284,7 @@
   --color-feature-bg: #142220;
   --color-feature-border: var(--night-border);
   --color-feature-text: var(--night-text);
-  --color-feature-muted: #7a9e97;
+  --color-feature-muted: var(--night-muted);
   --color-feature-label: var(--gold-100);
   --color-feature-note-label: #f8bca5;
   --color-feature-divider: var(--night-track);
@@ -354,7 +354,7 @@
     --color-compare-row-a: var(--ink-900);
     --color-compare-row-b: var(--night-track);
     --color-compare-divider: var(--night-border);
-    --color-compare-label: #7a9e96;
+    --color-compare-label: var(--night-muted);
     --color-compare-value: var(--night-text);
     --color-compare-match: var(--mint-200);
     --color-compare-remove-bg: transparent;
@@ -399,7 +399,7 @@
     --color-feature-bg: #142220;
     --color-feature-border: var(--night-border);
     --color-feature-text: var(--night-text);
-    --color-feature-muted: #7a9e97;
+    --color-feature-muted: var(--night-muted);
     --color-feature-label: var(--gold-100);
     --color-feature-note-label: #f8bca5;
     --color-feature-divider: var(--night-track);

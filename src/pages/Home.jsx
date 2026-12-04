@@ -13,6 +13,22 @@ const JOURNEY_STEPS = [
   { title: 'Explore', text: 'Compare career paths worth pursuing', Icon: RouteIcon },
 ]
 
+// The "How the assessment works" section, below the hero.
+const HOW_IT_WORKS = [
+  {
+    title: 'What you do',
+    text: `Rate ${totalQuestions} everyday work activities, from "Strongly Dislike" to "Strongly Like". There are no right or wrong answers.`,
+  },
+  {
+    title: 'What it tells you',
+    text: 'Which kinds of work interest you most, across six areas: Realistic, Investigative, Artistic, Social, Enterprising, and Conventional (RIASEC).',
+  },
+  {
+    title: 'How you get matches',
+    text: 'We compare your interests with those of more than 900 careers. A higher match means more similar interests. It does not predict how well you would do in the job.',
+  },
+]
+
 function Home() {
   const { answers } = useAssessment()
   const answeredCount = Object.keys(answers).length
@@ -32,6 +48,7 @@ function Home() {
   }
 
   return (
+    <>
     <section className="home">
       <div className="home-promise">
         <p className="home-eyebrow">Career clarity starts with</p>
@@ -72,6 +89,19 @@ function Home() {
         </div>
       </aside>
     </section>
+
+    <section className="how" aria-labelledby="how-title">
+      <h2 id="how-title">How the assessment works</h2>
+      <ul className="how-list">
+        {HOW_IT_WORKS.map(({ title, text }) => (
+          <li key={title} className="how-item">
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    </>
   )
 }
 

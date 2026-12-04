@@ -2,13 +2,13 @@ import { JOB_ZONE_OPTIONS } from '../lib/jobZones'
 import { CheckIcon } from './Icons'
 import './JobZoneFilter.css'
 
-// "Preparation level" filter in the Results sidebar.
+// "Preparation level" filter above the career matches on Results.
 // One option at a time; clicking the selected option again clears it.
 function JobZoneFilter({selectedZone, onSelect}){
     return(
         <section className="job-zone-filter" aria-labelledby="job-zone-filter-title">
             <h2 id="job-zone-filter-title" className="filter-label">
-                Preparation level
+                Filter by preparation level
             </h2>
 
             <ul className='filter-options'>
